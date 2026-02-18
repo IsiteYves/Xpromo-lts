@@ -1,0 +1,22 @@
+{
+    "name": "XPromo - Premium Promotional Products Australia",
+    "short_name": "XPromo",
+    "description": "Australia's leading promotional products supplier",
+    "icons": [
+        {
+            "src": "/xpromo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/favicon.ico",
+            "sizes": "32x32",
+            "type": "image/x-icon"
+        }
+    ],
+    "theme_color": "#0052CC",
+    "background_color": "#ffffff",
+    "display": "standalone",
+    "start_url": "/"
+}
